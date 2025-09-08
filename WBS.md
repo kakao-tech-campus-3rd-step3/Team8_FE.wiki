@@ -10,7 +10,7 @@
   - 사용자 초대 UI 구현
   - PDF 생성 UI 구현
 
-- ~~MSW Mock API 셋업 (BE와 상의 후 작업) @seongjin0320~~
+- ~~MSW Mock API 셋업 (BE와 상의 후 작업) @seongjin0320~~ 취소사유: 4주차에 백엔드 AWS 배포
   - ~~테크스펙 API 명세 기반 Mock API 만들기~~
 
 - 테크스펙에 명시된 누락된 기능 구현 @Moderator11 
