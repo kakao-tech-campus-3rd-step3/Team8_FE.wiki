@@ -10,8 +10,8 @@
   - 사용자 초대 UI 구현
   - PDF 생성 UI 구현
 
-- MSW Mock API 셋업 (BE와 상의 후 작업) @seongjin0320 
-  - 테크스펙 API 명세 기반 Mock API 만들기
+- ~~MSW Mock API 셋업 (BE와 상의 후 작업) @seongjin0320~~
+  - ~~테크스펙 API 명세 기반 Mock API 만들기~~
 
 - 테크스펙에 명시된 누락된 기능 구현 @Moderator11 
   - 회원 탈퇴 UI 구현
@@ -20,11 +20,13 @@
 - 컴포넌트 인터페이스 정의(Waypoint, Arrow, Memo) @Moderator11 
   - Figma에서 정리된 정보 기반 컴포넌트 인터페이스 정의
 
-**4주차**
-
-- API 연동 (axios, tanstack query) (MSW 있거나 BE Deploy 가능하면) @Moderator11 
+- API 연동 (axios, tanstack query) @seongjin0320
   - 인증 정보 전역 컨텍스트 제공 
   - 인증 토큰 interceptor 삽입
+
+**4주차**
+
+- API 연동 (axios, tanstack query) @Moderator11 
   - CRUD API 기능 세부 구현
 
 - Canvas & Interaction 구현 (React Flow) @Moderator11 @whyyhyh @seongjin0320 
